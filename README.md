@@ -14,26 +14,6 @@ touch web pages.
 - Editable blur, saturation, tint and radius
 - Respects `prefers-reduced-transparency`
 
-## How Nebula does it
-
-[Zen-Nebula](https://github.com/JustADumbPrsn/Zen-Nebula) is a full theme. Its
-translucency comes from a small set of CSS tricks, not from JavaScript:
-
-1. It clears the opaque window layer and paints a semi-transparent tint over it:
-   `#zen-main-app-wrapper { background: rgb(255 255 255 / 20%) }`.
-2. It makes the toolbar background transparent and applies
-   `backdrop-filter: blur(32px) saturate(140%)` to the surfaces that should be
-   frosted.
-3. It uses `light-dark()` tints for light and dark mode, plus a 1px inner edge
-   and a soft shadow to keep the glass readable.
-4. It asks users to enable `browser.tabs.allow_transparent_browser` when they
-   also want web page backgrounds to show the Zen wallpaper.
-
-Zen Glass keeps step 1 to 3 and drops everything else. There is no page
-transparency, no animations, no tab restyling and no JavaScript. If you want the
-website itself to be transparent too, enable `browser.tabs.allow_transparent_browser`
-in `about:config`; this mod does not depend on it.
-
 ## Install with Sine
 
 1. Open Zen settings and go to **Sine**.
